@@ -6,7 +6,7 @@
     <a href="https://addons.mozilla.org/en-US/firefox/addon/hacktools" target="_blank">
       <img alt="mozilla" src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=Firefox-Browser&logoColor=white" />
     </a>
-    <a href="https://chrome.google.com/webstore/detail/hack-tools/cmbndhnoonmghfofefkcccljbkdpamhi?hl=en" target="_blank">
+    <a href="https://chromewebstore.google.com/detail/hack-tools/cmbndhnoonmghfofefkcccljbkdpamhi?hl=en" target="_blank">
       <img alt="chrome-extension" src="https://img.shields.io/badge/Google%20Chrome-4285F4?style=for-the-badge&logo=GoogleChrome&logoColor=white" />
     </a>
     <a href="https://github.com/LasCC/Hack-Tools/issues/88" target="_blank">
@@ -111,7 +111,7 @@ To open the command palette, you can use the shortcut <kbd>CTRL</kbd> + <kbd>K</
 
 You can download the **latest build** [here.](https://github.com/LasCC/Hack-Tools/releases)
 
-Or, you can download the extension on the **chrome web store** [here.](https://chrome.google.com/webstore/detail/hack-tools/cmbndhnoonmghfofefkcccljbkdpamhi)
+Or, you can download the extension on the **chrome web store** [here.](https://chromewebstore.google.com/detail/hack-tools/cmbndhnoonmghfofefkcccljbkdpamhi)
 
 Otherwise, you can build the project yourself from the source code
 
